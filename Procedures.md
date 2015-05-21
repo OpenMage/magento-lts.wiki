@@ -1,4 +1,4 @@
-* (Unofficial) Community Patches
+* Pull Requests
   * No new features
   * Only security patches or bug fixes
   * Must be approved by 50% of maintainers
