@@ -1,7 +1,7 @@
 ##Branches 
 * New branch for every version release from Magento
 
-##Magento Patches
+##Magento SUPEE Patches
   * Always approved to be applied (via pull requests)
   * Must update the README changelog in second commit with patch name and commit hash
   * No new tags for patches - it can be assumed that requiring the branch for your Magento version will be up-to-date with the latest patches.
