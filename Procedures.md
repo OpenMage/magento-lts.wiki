@@ -9,6 +9,7 @@
 ##Pull Requests
   * No new features
   * Only security patches or bug fixes
-  * Must be approved by 50% of maintainers
+  * Please create an issue describing the bug
+  * Must be approved by at least 3 maintainers
   * Patches should include unit tests
 
