@@ -1,13 +1,27 @@
-**Question:** I used to work with the firegento/magento package and I want to give openmage/magento-lts a try to test some fixes. Since you're not using "magento-core" composer package type, which composer installer do I need to use?
+The suggested way to install this Magento 1 Fork is via composer. For this we know of two working installers with support for the magento core as dependency.
 
-**Answer:**
+**aydin-hassan/magento-core-composer-installer:**
 ```
 {
     "require": {
-        "aoepeople/composer-installers": "*",
-        "openmage/magento-lts": "1.9.3.1-dev"
+        "aydin-hassan/magento-core-composer-installer": "*",
+        "openmage/magento-lts": "1.9.3.x-dev"
+    },
+    "extra": {
+        "magento-core-package-type": "magento-source"
     }
 }
 ```
 
-**Note:** switching to AOEs composer installer will wipe your htdocs folder, it's not just copying the magneto-lts files. If you already symlink local.xml, media and var folder - then just go ahead.
+**aoepeople/composer-installers:** 
+
+```
+{
+    "require": {
+        "aoepeople/composer-installers": "*",
+        "openmage/magento-lts": "1.9.3.x-dev"
+    }
+}
+```
+
+**Note:** switching to AOEs composer installer will wipe your htdocs folder, it’s not just copying the magento-lts files. If you already symlink local.xml, media and var folder - then just go ahead.
